@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: smart-notification-platform
+  datasource:
+    url: jdbc:oracle:thin:@192.168.59.8:1521:tcbsweb?useSSL=false
+    username: halong
+    password: halong
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.OracleDialect
+  data:
+    redis:
+      host: 192.168.60.9
+      port: 8379
+
